@@ -265,7 +265,7 @@
     }
     if ((k === 'r' || k === 'R') && state.running) { e.preventDefault(); restartProblem(); return; }
     if ((k === 'n' || k === 'N') && state.running) { e.preventDefault(); nextProblem(); return; }
-    var side = (k === 'ArrowLeft' || k === 'f' || k === 'F') ? 0 : (k === 'ArrowRight' || k === 'j' || k === 'J') ? 1 : -1;
+    var side = (k === 'ArrowUp' || k === 'ArrowLeft' || k === 'f' || k === 'F') ? 0 : (k === 'ArrowDown' || k === 'ArrowRight' || k === 'j' || k === 'J') ? 1 : -1;
     if (side >= 0 && state.running) { e.preventDefault(); answer(state.answers.length, side); }
   });
 
