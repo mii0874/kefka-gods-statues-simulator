@@ -1,0 +1,8 @@
+{
+  "name": "kefka-gods-statues-simulator",
+  "private": true,
+  "description": "絶妖星乱舞 P1 ギミック判断練習（D4視点）",
+  "scripts": {
+    "test": "node --test tests/*.test.js"
+  }
+}
